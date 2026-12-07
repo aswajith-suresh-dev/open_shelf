@@ -42,7 +42,7 @@ function Signup() {
   return (
     <div className="min-h-screen bg-[#F5F3EA] flex items-center justify-center p-4 sm:p-6">
       <div className="w-full max-w-6xl min-h-[650px] bg-white rounded-3xl shadow-lg overflow-hidden grid grid-cols-1 md:grid-cols-2">
-        {/* Left - Branding Section */}
+     
         <div className="bg-[#285943] text-white p-8 sm:p-12 flex flex-col justify-center">
           <h1 className="text-3xl sm:text-4xl font-bold mb-6">
             OpenShelf<span className="text-[#D99B62]">.</span>
@@ -85,7 +85,6 @@ function Signup() {
           </div>
         </div>
 
-        {/* Right - Signup Form */}
         <div className="p-8 sm:p-12 lg:p-16 flex flex-col justify-center">
           <div className="w-full max-w-md mx-auto">
             <h2 className="text-2xl font-bold text-[#26352D] mb-2">

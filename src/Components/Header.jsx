@@ -97,7 +97,7 @@ function Header({ searchTerm, setSearchTerm, loggedInUser, setLoggedInUser }) {
           )}
         </div>
 
-        {/* Mobile Menu Button */}
+     
         <button
           onClick={() => setMenuOpen(!menuOpen)}
           className="md:hidden text-[#285943] p-2"
@@ -107,7 +107,7 @@ function Header({ searchTerm, setSearchTerm, loggedInUser, setLoggedInUser }) {
         </button>
       </div>
 
-      {/* Mobile Search */}
+     
       <div className="md:hidden px-4 pb-3">
         <div className="flex items-center bg-[#F5F3EA] rounded-xl px-4 py-3 gap-3">
           <FaSearch className="text-gray-500" />
@@ -122,7 +122,7 @@ function Header({ searchTerm, setSearchTerm, loggedInUser, setLoggedInUser }) {
         </div>
       </div>
 
-      {/* Mobile Menu */}
+      
       {menuOpen && (
         <div className="md:hidden border-t border-gray-200 px-5 py-4 bg-white">
          {loggedInUser ? (
