@@ -1,0 +1,137 @@
+{
+  "users": [
+    {
+      "name": "John",
+      "email": "john@gmail.com",
+      "password": "john",
+      "id": "_gT0yBMkcsQ"
+    },
+    {
+      "name": "meena",
+      "email": "meena@gmail.com",
+      "password": "meena",
+      "id": "iyb-6jDuVIY"
+    }
+  ],
+  "posts": [
+    {
+      "title": "The Odin Project – Learn Web Development for Free",
+      "description": "Found an amazing platform for learning full-stack web development. It covers HTML, CSS, JavaScript, React, Node.js, and databases through practical projects. Perfect for anyone starting their developer journey.",
+      "image": "https://res.cloudinary.com/sxtk7tzy/image/upload/v1796626440/rw1tam7wdgiu4kw1vn8j.webp",
+      "userId": "_gT0yBMkcsQ",
+      "userName": "John",
+      "createdAt": "2026-12-07T06:53:58.382Z",
+      "id": "xzb8vOHOMUk"
+    },
+    {
+      "title": "Notion – Organise Your Entire Life",
+      "description": "Notion is a useful tool for managing notes, daily tasks, study plans, and projects. Its customisable workspace makes it easier to keep everything organised in one place.",
+      "image": "https://res.cloudinary.com/sxtk7tzy/image/upload/v1796626525/uudterkoxngk0uz489kv.webp",
+      "userId": "_gT0yBMkcsQ",
+      "userName": "John",
+      "createdAt": "2026-12-07T06:55:23.577Z",
+      "id": "3v96Md_IpjI"
+    },
+    {
+      "title": "Figma Community – Discover Free Design Resources",
+      "description": "A great place to find free UI kits, website templates, icons, and design inspiration. Particularly useful for developers who want to improve their UI design skills.",
+      "image": "https://res.cloudinary.com/sxtk7tzy/image/upload/v1796626817/ex4gt0njthchrqbjpodk.gif",
+      "userId": "_gT0yBMkcsQ",
+      "userName": "John",
+      "createdAt": "2026-12-07T07:00:15.323Z",
+      "id": "ud3yDxQ7tEg"
+    },
+    {
+      "title": "The Secret in Their Eyes – An Underrated Masterpiece",
+      "description": "A retired investigator revisits an unresolved murder case that has haunted him for decades. What begins as a search for justice slowly unfolds into a deeply moving story about love, regret, obsession, and the passage of time. Brilliant storytelling, powerful performances, and an unforgettable ending. A hidden gem that deserves far more attention!",
+      "image": "https://res.cloudinary.com/sxtk7tzy/image/upload/v1796627343/vhzg5i5me0jjeputkzz3.jpg",
+      "userId": "iyb-6jDuVIY",
+      "userName": "meena",
+      "createdAt": "2026-12-07T07:09:02.093Z",
+      "id": "d8K0q8G9zgc"
+    },
+    {
+      "title": "Sony WH-1000XM5 – A Premium Audio Experience",
+      "description": "Looking for headphones that combine excellent sound quality, powerful active noise cancellation, and exceptional comfort? The Sony WH-1000XM5 delivers all three. Its immersive audio, impressive battery life, and crystal-clear call quality make it a great choice for music lovers, students, and professionals. Definitely worth checking out!",
+      "image": "https://res.cloudinary.com/sxtk7tzy/image/upload/v1796627693/legjtbgbnimjngcvg6ao.avif",
+      "userId": "iyb-6jDuVIY",
+      "userName": "meena",
+      "createdAt": "2026-12-07T07:14:52.101Z",
+      "id": "9c2WDcXiXsM"
+    },
+    {
+      "title": "asdf",
+      "description": "asd",
+      "image": "https://res.cloudinary.com/sxtk7tzy/image/upload/v1796628656/nwaw0icapswnqsplena3.jpg",
+      "userId": "iyb-6jDuVIY",
+      "userName": "meena",
+      "createdAt": "2026-12-07T07:30:54.883Z",
+      "id": "7QDG9QFBUH4"
+    },
+    {
+      "title": "asdf",
+      "description": "asdf",
+      "image": "https://res.cloudinary.com/sxtk7tzy/image/upload/v1797617903/sfbsz2k8zksvyboo7qgm.png",
+      "userId": "ndiDKjskHSk",
+      "userName": "a",
+      "createdAt": "2026-12-18T18:18:19.525Z",
+      "id": "3a8-FD-BLT8"
+    }
+  ],
+  "comments": [
+    {
+      "postId": "xzb8vOHOMUk",
+      "userId": "iyb-6jDuVIY",
+      "userName": "meena",
+      "text": "Thank you for the suggestion.It helps a lot",
+      "createdAt": "2026-12-07T07:05:03.885Z",
+      "id": "jGM-OEMZybk"
+    },
+    {
+      "postId": "ud3yDxQ7tEg",
+      "userId": "iyb-6jDuVIY",
+      "userName": "meena",
+      "text": "yeah.And it has a very big community",
+      "createdAt": "2026-12-07T07:16:28.726Z",
+      "id": "6duz8On8s80"
+    }
+  ],
+  "upvotes": [
+    {
+      "postId": "3v96Md_IpjI",
+      "userId": "_gT0yBMkcsQ",
+      "id": "u_2tfR6Wfzg"
+    },
+    {
+      "postId": "ud3yDxQ7tEg",
+      "userId": "_gT0yBMkcsQ",
+      "id": "e7zL1XFo5C0"
+    },
+    {
+      "postId": "xzb8vOHOMUk",
+      "userId": "_gT0yBMkcsQ",
+      "id": "e8jOIIGEkh8"
+    },
+    {
+      "postId": "xzb8vOHOMUk",
+      "userId": "iyb-6jDuVIY",
+      "id": "siqi_2mhFSw"
+    },
+    {
+      "postId": "d8K0q8G9zgc",
+      "userId": "iyb-6jDuVIY",
+      "id": "8NAGW7orurs"
+    },
+    {
+      "postId": "9c2WDcXiXsM",
+      "userId": "iyb-6jDuVIY",
+      "id": "Hybijy5XF_8"
+    },
+    {
+      "postId": "ud3yDxQ7tEg",
+      "userId": "iyb-6jDuVIY",
+      "id": "el2PDHGSZHQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
