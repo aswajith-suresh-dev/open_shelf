@@ -83,4 +83,4 @@ To enable image uploads, configure your own Cloudinary account and unsigned uplo
 The goal of OpenShelf is to create a simple platform where people can share useful resources, discover new content, and learn from one another through community interaction.
 
 ---
-✍️,signed Aswajith
+✍️ , Signed Aswajith
